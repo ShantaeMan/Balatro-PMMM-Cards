@@ -1,0 +1,12 @@
+{
+	"id": "PMMMDeck",
+	"name": "Puella Magi Madoka Magica Deck",
+	"display_name": "Puella Magi Madoka Magica Deck",
+	"author": ["PhilDAWG"],
+	"description": "Puella Magi Madoka Magica card texture pack",
+	"prefix": "PMMMDeck",
+	"main_file": "deck.lua",
+	"priority": 0,
+	"version": "1.0.0",
+	"dependencies": ["malverk (>=1.1.3a)"],
+}
